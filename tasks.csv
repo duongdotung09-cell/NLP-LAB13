@@ -1,0 +1,81 @@
+task_id,question,required_tools,expected_answer,task_type,category,answer_keywords,ordered
+C01,What is 125 * 37?,"[""calculator""]",4625,single_tool,calculator,4625,False
+C02,What is 17 × 29?,"[""calculator""]",493,single_tool,calculator,493,False
+C03,What is 2 to the power of 10?,"[""calculator""]",1024,single_tool,calculator,1024,False
+C04,What is 15% of 840?,"[""calculator""]",126,single_tool,calculator,126,False
+C05,What is the square root of 2025?,"[""calculator""]",45,single_tool,calculator,45,False
+C06,What is the natural logarithm of 100?,"[""calculator""]",4.60517,single_tool,calculator,4.605,False
+C07,What is log10(1000000 / 1000)?,"[""calculator""]",3,single_tool,calculator,3,False
+C08,Compute (17 + 23) * (48 - 19).,"[""calculator""]",1160,single_tool,calculator,1160,False
+C09,What is 1/3 + 1/6?,"[""calculator""]",0.5,single_tool,calculator,0.5|1/2,False
+C10,What is 7 factorial?,"[""calculator""]",5040,single_tool,calculator,5040,False
+C11,"What is the average of 12, 15, 20 and 33?","[""calculator""]",20,single_tool,calculator,20,False
+C12,"If 8 of the 10 retrieved documents are relevant, what is the precision at 10 (8 divided by 10)?","[""calculator""]",0.8,single_tool,calculator,0.8|80%,False
+C13,What is the reciprocal rank when the first relevant document is at rank 4 (1 divided by 4)?,"[""calculator""]",0.25,single_tool,calculator,0.25|1/4,False
+C14,Compute the F1 score 2 * P * R / (P + R) for precision P = 0.6 and recall R = 0.9.,"[""calculator""]",0.72,single_tool,calculator,0.72,False
+C15,"A corpus has 1,000,000 documents and a term appears in 1,000 of them. Compute IDF = log10(N / df).","[""calculator""]",3,single_tool,calculator,3,False
+C16,What is 0.5 * 128?,"[""calculator""]",64,single_tool,calculator,64,False
+C17,What is 25 * 16?,"[""calculator""]",400,single_tool,calculator,400,False
+C18,What is 3.5 billion divided by 7 million?,"[""calculator""]",500,single_tool,calculator,500,False
+C19,What is e to the power of 2?,"[""calculator""]",7.389056,single_tool,calculator,7.389,False
+C20,What is (2^16 - 1) / 5?,"[""calculator""]",13107,single_tool,calculator,13107,False
+R01,"According to the course documents, what does tf-idf measure?","[""retrieve""]",The importance of a word to a document in a collection or corpus.,single_tool,retrieval,importan;document,False
+R02,"According to the course documents, who introduced inverse document frequency (idf), and in which year?","[""retrieve""]","Karen Spärck Jones, 1972.",single_tool,retrieval,Jones;1972,False
+R03,"According to the course documents, what values are usually chosen for the BM25 parameters k1 and b?","[""retrieve""]","k1 in [1.2, 2.0] and b = 0.75.",single_tool,retrieval,1.2;0.75,False
+R04,"According to the course documents, what does BM stand for in Okapi BM25?","[""retrieve""]",Best matching.,single_tool,retrieval,best match,False
+R05,"According to the course documents, what does an inverted index store?","[""retrieve""]","A mapping from content (words, numbers) to its locations in documents.",single_tool,retrieval,location,False
+R06,"According to the course documents, what is precision in information retrieval?","[""retrieve""]",The fraction of relevant instances among the retrieved instances.,single_tool,retrieval,relevant;retrieved,False
+R07,"According to the course documents, what kind of data structure is the HNSW algorithm based on?","[""retrieve""]",A proximity graph.,single_tool,retrieval,graph,False
+R08,"According to the course documents, in which year was the term retrieval-augmented generation (RAG) introduced?","[""retrieve""]",2020.,single_tool,retrieval,2020,False
+R09,"According to the course documents, at which company was Word2Vec developed?","[""retrieve""]",Google.,single_tool,retrieval,Google,False
+R10,"According to the course documents, at which university was GloVe developed?","[""retrieve""]",Stanford University.,single_tool,retrieval,Stanford,False
+R11,"According to the course documents, who first described byte-pair encoding, and in which year?","[""retrieve""]","Philip Gage, 1994.",single_tool,retrieval,Gage;1994,False
+R12,"According to the course documents, who wrote the first published stemmer?","[""retrieve""]",Julie Beth Lovins (1968).,single_tool,retrieval,Lovins,False
+R13,"According to the course documents, what are the three gates of an LSTM unit?","[""retrieve""]","Forget gate, input gate, output gate.",single_tool,retrieval,forget;input;output,False
+R14,"According to the course documents, what is the title of the 2017 paper that proposed the original transformer architecture?","[""retrieve""]",Attention Is All You Need.,single_tool,retrieval,Attention Is All You Need,False
+R15,"According to the course documents, how many parameters do BERT-BASE and BERT-LARGE have?","[""retrieve""]",110 million and 340 million.,single_tool,retrieval,110;340,False
+R16,"According to the course documents, what percentage of tokens is selected for prediction in BERT's masked language modeling?","[""retrieve""]",15%.,single_tool,retrieval,15,False
+R17,"According to the course documents, what is the context window size of GPT-3?","[""retrieve""]","2,048 tokens.",single_tool,retrieval,2048,False
+R18,"According to the course documents, who developed ELIZA, and at which institution?","[""retrieve""]","Joseph Weizenbaum, MIT.",single_tool,retrieval,Weizenbaum;MIT|Massachusetts Institute,False
+R19,"According to the course documents, where and in which year was BLEU invented?","[""retrieve""]","IBM, 2001.",single_tool,retrieval,IBM;2001,False
+R20,"According to the course documents, what does ROUGE stand for?","[""retrieve""]",Recall-Oriented Understudy for Gisting Evaluation.,single_tool,retrieval,Gisting,False
+L01,What is the title of document doc04?,"[""lookup""]",Vector space model,single_tool,lookup,vector space,False
+L02,What is the title of document doc10?,"[""lookup""]",Nearest neighbor search,single_tool,lookup,nearest neighbo,False
+L03,What is the title of document doc23?,"[""lookup""]",Stemming,single_tool,lookup,stemming,False
+L04,What is the title of document doc29?,"[""lookup""]",Recurrent neural network,single_tool,lookup,recurrent,False
+L05,What is the title of document doc41?,"[""lookup""]",Mixture of experts,single_tool,lookup,mixture of experts,False
+L06,What is the title of document doc45?,"[""lookup""]",Prompt engineering,single_tool,lookup,prompt engineering,False
+L07,What is the title of document doc55?,"[""lookup""]",Sentiment analysis,single_tool,lookup,sentiment,False
+L08,What is the title of document doc60?,"[""lookup""]",Hidden Markov model,single_tool,lookup,hidden markov,False
+L09,Which article is document doc63?,"[""lookup""]",Naive Bayes classifier,single_tool,lookup,naive bayes,False
+L10,Which article is document doc72?,"[""lookup""]",Residual neural network,single_tool,lookup,residual,False
+L11,How many words does document doc06 contain?,"[""lookup""]",1703,single_tool,lookup,1703,False
+L12,How many words does document doc14 contain?,"[""lookup""]",2199,single_tool,lookup,2199,False
+L13,How many words does document doc19 contain?,"[""lookup""]",3029,single_tool,lookup,3029,False
+L14,How many words does document doc31 contain?,"[""lookup""]",405,single_tool,lookup,405,False
+L15,How many words does document doc43 contain?,"[""lookup""]",1029,single_tool,lookup,1029,False
+L16,How many words does document doc50 contain?,"[""lookup""]",5044,single_tool,lookup,5044,False
+L17,How many words does document doc70 contain?,"[""lookup""]",795,single_tool,lookup,795,False
+L18,What is the URL of document doc26?,"[""lookup""]",https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation,single_tool,lookup,Latent_Dirichlet_allocation,False
+L19,What is the URL of document doc33?,"[""lookup""]",https://en.wikipedia.org/wiki/Transformer_(deep_learning),single_tool,lookup,wiki/Transformer,False
+L20,What is the URL of document doc66?,"[""lookup""]",https://en.wikipedia.org/wiki/Backpropagation,single_tool,lookup,wiki/Backpropagation,False
+M01,"According to the course documents, what is TF-IDF, and calculate 0.5 × 128?","[""retrieve"", ""calculator""]",A measure of the importance of a word to a document; 64.,multi_tool,multi_step,importan;64,False
+M02,"According to the course documents, what does BM stand for in Okapi BM25, and what is 25 × 16?","[""retrieve"", ""calculator""]",Best matching; 400.,multi_tool,multi_step,best match;400,False
+M03,"According to the course documents, at which company was Word2Vec developed, and what is 17 × 29?","[""retrieve"", ""calculator""]",Google; 493.,multi_tool,multi_step,Google;493,False
+M04,"According to the course documents, what are the three gates of an LSTM unit, and what is the square root of 144?","[""retrieve"", ""calculator""]","Forget, input, output gates; 12.",multi_tool,multi_step,forget;input;output;12,False
+M05,"According to the course documents, what does ROUGE stand for, and what is 15% of 200?","[""retrieve"", ""calculator""]",Recall-Oriented Understudy for Gisting Evaluation; 30.,multi_tool,multi_step,Gisting;30,False
+M06,"According to the course documents, at which university was GloVe developed, and what is 2 to the power of 8?","[""retrieve"", ""calculator""]",Stanford; 256.,multi_tool,multi_step,Stanford;256,False
+M07,"According to the course documents, what is TF-IDF, and if a corpus has 5000 documents, what is the IDF = ln(5000/50) of a term that appears in 50 documents?","[""retrieve"", ""calculator""]",A measure of word importance to a document; IDF = ln(100) = 4.605.,multi_tool,multi_step,importan;4.605,False
+M08,"According to the course documents, in which year did Karen Spärck Jones introduce IDF? How many years before 2026 was that?","[""retrieve"", ""calculator""]",1972; 54 years.,multi_tool,multi_step,1972;54,True
+M09,"According to the course documents, what percentage of tokens does BERT select for prediction in masked language modeling? How many tokens is that for a 512-token sequence?","[""retrieve"", ""calculator""]",15%; 76.8 tokens.,multi_tool,multi_step,15;76.8,True
+M10,"According to the course documents, what is the context window size of GPT-3 in tokens? How many tokens do 4 such windows hold?","[""retrieve"", ""calculator""]",2048; 8192 tokens.,multi_tool,multi_step,2048;8192,True
+M11,"According to the course documents, in which year was BLEU invented? How many years passed from then until 2026?","[""retrieve"", ""calculator""]",2001; 25 years.,multi_tool,multi_step,2001;25,True
+M12,"According to the course documents, in which year was the Viterbi algorithm proposed? How many years later was the transformer paper published in 2017?","[""retrieve"", ""calculator""]",1967; 50 years.,multi_tool,multi_step,1967;50,True
+M13,"According to the course documents, how many parameters does BERT-LARGE have? How many times larger is that than 110 million?","[""retrieve"", ""calculator""]",340 million; about 3.09 times.,multi_tool,multi_step,340;3.09,True
+M14,"How many words does document doc17 contain, and what is that number multiplied by 3?","[""lookup"", ""calculator""]",366; 1098.,multi_tool,multi_step,366;1098,True
+M15,What is the sum of the word counts of documents doc08 and doc21?,"[""lookup"", ""calculator""]",221 + 231 = 452.,multi_tool,multi_step,452,True
+M16,How many words does document doc59 contain? What is that number divided by 4?,"[""lookup"", ""calculator""]",172; 43.,multi_tool,multi_step,172;43,True
+M17,"What is the title of document doc02, and what is 1.2 + 0.75?","[""lookup"", ""calculator""]",Okapi BM25; 1.95.,multi_tool,multi_step,BM25;1.95,False
+M18,How many more words does document doc05 have than document doc12?,"[""lookup"", ""calculator""]",540 - 461 = 79.,multi_tool,multi_step,79,True
+M19,"What is the title of document doc58, and in which year was it invented according to the course documents?","[""lookup"", ""retrieve""]",BLEU; 2001.,multi_tool,multi_step,BLEU;2001,True
+M20,"What is the title of document doc22, and who first described it according to the course documents?","[""lookup"", ""retrieve""]",Byte-pair encoding; Philip Gage.,multi_tool,multi_step,byte-pair|byte pair;Gage,True

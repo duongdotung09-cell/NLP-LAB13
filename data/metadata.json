@@ -1,0 +1,672 @@
+{
+  "name": "NLP-Wiki: Wikipedia articles on NLP, information retrieval and machine learning",
+  "source": "English Wikipedia (MediaWiki API, plaintext extracts)",
+  "license": "CC BY-SA 4.0",
+  "retrieved_at": "2026-11-21",
+  "n_documents": 72,
+  "n_words_total": 163333,
+  "n_words_min": 172,
+  "n_words_max": 7990,
+  "n_words_mean": 2268.5,
+  "cleaning": [
+    "removed {\\displaystyle ...} LaTeX blocks",
+    "removed sections: bibliography, citations, external links, footnotes, further reading, notes, notes and references, references, see also, sources",
+    "section headings kept as standalone lines"
+  ],
+  "fields": {
+    "doc_id": "docNN",
+    "title": "article title",
+    "text": "cleaned plain text",
+    "metadata": "url, revision_id, revision_timestamp, n_words"
+  },
+  "documents": [
+    {
+      "doc_id": "doc01",
+      "title": "Tf–idf",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tf%E2%80%93idf",
+      "revision_id": 1381781093,
+      "revision_timestamp": "2026-10-24T19:45:32Z",
+      "n_words": 1735
+    },
+    {
+      "doc_id": "doc02",
+      "title": "Okapi BM25",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+      "revision_id": 1383710681,
+      "revision_timestamp": "2026-11-04T08:48:03Z",
+      "n_words": 772
+    },
+    {
+      "doc_id": "doc03",
+      "title": "Information retrieval",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Information_retrieval",
+      "revision_id": 1385708733,
+      "revision_timestamp": "2026-11-14T21:27:17Z",
+      "n_words": 3334
+    },
+    {
+      "doc_id": "doc04",
+      "title": "Vector space model",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vector_space_model",
+      "revision_id": 1381025225,
+      "revision_timestamp": "2026-10-19T14:45:23Z",
+      "n_words": 1022
+    },
+    {
+      "doc_id": "doc05",
+      "title": "Inverted index",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inverted_index",
+      "revision_id": 1386673722,
+      "revision_timestamp": "2026-11-19T22:05:03Z",
+      "n_words": 540
+    },
+    {
+      "doc_id": "doc06",
+      "title": "Cosine similarity",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cosine_similarity",
+      "revision_id": 1378075969,
+      "revision_timestamp": "2026-10-02T20:56:58Z",
+      "n_words": 1703
+    },
+    {
+      "doc_id": "doc07",
+      "title": "Precision and recall",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+      "revision_id": 1384589056,
+      "revision_timestamp": "2026-11-09T00:58:02Z",
+      "n_words": 2959
+    },
+    {
+      "doc_id": "doc08",
+      "title": "Mean reciprocal rank",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mean_reciprocal_rank",
+      "revision_id": 1218582630,
+      "revision_timestamp": "2024-04-12T15:42:59Z",
+      "n_words": 221
+    },
+    {
+      "doc_id": "doc09",
+      "title": "Discounted cumulative gain",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Discounted_cumulative_gain",
+      "revision_id": 1383184584,
+      "revision_timestamp": "2026-11-01T11:53:45Z",
+      "n_words": 1397
+    },
+    {
+      "doc_id": "doc10",
+      "title": "Nearest neighbor search",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+      "revision_id": 1381028372,
+      "revision_timestamp": "2026-10-19T15:15:20Z",
+      "n_words": 2210
+    },
+    {
+      "doc_id": "doc11",
+      "title": "Hierarchical navigable small world",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+      "revision_id": 1369131893,
+      "revision_timestamp": "2026-08-13T02:48:09Z",
+      "n_words": 820
+    },
+    {
+      "doc_id": "doc12",
+      "title": "Vector database",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vector_database",
+      "revision_id": 1384354448,
+      "revision_timestamp": "2026-11-07T21:34:02Z",
+      "n_words": 461
+    },
+    {
+      "doc_id": "doc13",
+      "title": "Retrieval-augmented generation",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+      "revision_id": 1385966070,
+      "revision_timestamp": "2026-11-16T04:34:40Z",
+      "n_words": 1728
+    },
+    {
+      "doc_id": "doc14",
+      "title": "Question answering",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Question_answering",
+      "revision_id": 1380981467,
+      "revision_timestamp": "2026-10-19T06:24:56Z",
+      "n_words": 2199
+    },
+    {
+      "doc_id": "doc15",
+      "title": "Latent semantic analysis",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Latent_semantic_analysis",
+      "revision_id": 1383242302,
+      "revision_timestamp": "2026-11-01T18:37:50Z",
+      "n_words": 4489
+    },
+    {
+      "doc_id": "doc16",
+      "title": "Bag-of-words model",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bag-of-words_model",
+      "revision_id": 1376504151,
+      "revision_timestamp": "2026-09-24T15:17:06Z",
+      "n_words": 524
+    },
+    {
+      "doc_id": "doc17",
+      "title": "N-gram",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/N-gram",
+      "revision_id": 1385151868,
+      "revision_timestamp": "2026-11-12T03:51:21Z",
+      "n_words": 366
+    },
+    {
+      "doc_id": "doc18",
+      "title": "Word embedding",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Word_embedding",
+      "revision_id": 1386022463,
+      "revision_timestamp": "2026-11-16T12:32:12Z",
+      "n_words": 1470
+    },
+    {
+      "doc_id": "doc19",
+      "title": "Word2Vec",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Word2Vec",
+      "revision_id": 1384645260,
+      "revision_timestamp": "2026-11-09T09:02:22Z",
+      "n_words": 3029
+    },
+    {
+      "doc_id": "doc20",
+      "title": "GloVe",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GloVe",
+      "revision_id": 1381528889,
+      "revision_timestamp": "2026-10-23T03:10:14Z",
+      "n_words": 884
+    },
+    {
+      "doc_id": "doc21",
+      "title": "FastText",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/FastText",
+      "revision_id": 1384644205,
+      "revision_timestamp": "2026-11-09T08:46:18Z",
+      "n_words": 231
+    },
+    {
+      "doc_id": "doc22",
+      "title": "Byte-pair encoding",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Byte-pair_encoding",
+      "revision_id": 1346605957,
+      "revision_timestamp": "2026-04-01T20:21:51Z",
+      "n_words": 834
+    },
+    {
+      "doc_id": "doc23",
+      "title": "Stemming",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stemming",
+      "revision_id": 1369011809,
+      "revision_timestamp": "2026-08-12T09:54:46Z",
+      "n_words": 2670
+    },
+    {
+      "doc_id": "doc24",
+      "title": "Lemmatization",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lemmatization",
+      "revision_id": 1317890829,
+      "revision_timestamp": "2025-10-20T17:19:26Z",
+      "n_words": 572
+    },
+    {
+      "doc_id": "doc25",
+      "title": "Stop word",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stop_word",
+      "revision_id": 1384628073,
+      "revision_timestamp": "2026-11-09T05:55:53Z",
+      "n_words": 661
+    },
+    {
+      "doc_id": "doc26",
+      "title": "Latent Dirichlet allocation",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation",
+      "revision_id": 1380964178,
+      "revision_timestamp": "2026-10-19T02:50:24Z",
+      "n_words": 3146
+    },
+    {
+      "doc_id": "doc27",
+      "title": "Language model",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Language_model",
+      "revision_id": 1385623694,
+      "revision_timestamp": "2026-11-14T08:12:28Z",
+      "n_words": 655
+    },
+    {
+      "doc_id": "doc28",
+      "title": "Large language model",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "revision_id": 1386324789,
+      "revision_timestamp": "2026-11-17T23:02:44Z",
+      "n_words": 7990
+    },
+    {
+      "doc_id": "doc29",
+      "title": "Recurrent neural network",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Recurrent_neural_network",
+      "revision_id": 1383645247,
+      "revision_timestamp": "2026-11-03T22:34:57Z",
+      "n_words": 4919
+    },
+    {
+      "doc_id": "doc30",
+      "title": "Long short-term memory",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Long_short-term_memory",
+      "revision_id": 1380313689,
+      "revision_timestamp": "2026-10-15T00:50:31Z",
+      "n_words": 1981
+    },
+    {
+      "doc_id": "doc31",
+      "title": "Gated recurrent unit",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gated_recurrent_unit",
+      "revision_id": 1368041305,
+      "revision_timestamp": "2026-08-06T17:48:43Z",
+      "n_words": 405
+    },
+    {
+      "doc_id": "doc32",
+      "title": "Attention (machine learning)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+      "revision_id": 1386512027,
+      "revision_timestamp": "2026-11-18T23:28:34Z",
+      "n_words": 2380
+    },
+    {
+      "doc_id": "doc33",
+      "title": "Transformer (deep learning)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+      "revision_id": 1386435542,
+      "revision_timestamp": "2026-11-18T14:47:44Z",
+      "n_words": 6596
+    },
+    {
+      "doc_id": "doc34",
+      "title": "Seq2seq",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Seq2seq",
+      "revision_id": 1384373624,
+      "revision_timestamp": "2026-11-07T23:15:16Z",
+      "n_words": 1767
+    },
+    {
+      "doc_id": "doc35",
+      "title": "BERT (language model)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BERT_(language_model)",
+      "revision_id": 1386056233,
+      "revision_timestamp": "2026-11-16T17:40:39Z",
+      "n_words": 2492
+    },
+    {
+      "doc_id": "doc36",
+      "title": "GPT-2",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GPT-2",
+      "revision_id": 1385344476,
+      "revision_timestamp": "2026-11-12T22:16:09Z",
+      "n_words": 2055
+    },
+    {
+      "doc_id": "doc37",
+      "title": "GPT-3",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GPT-3",
+      "revision_id": 1382821298,
+      "revision_timestamp": "2026-10-30T13:47:43Z",
+      "n_words": 2447
+    },
+    {
+      "doc_id": "doc38",
+      "title": "GPT-4",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GPT-4",
+      "revision_id": 1384084622,
+      "revision_timestamp": "2026-11-06T14:04:31Z",
+      "n_words": 2266
+    },
+    {
+      "doc_id": "doc39",
+      "title": "T5 (language model)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/T5_(language_model)",
+      "revision_id": 1381540684,
+      "revision_timestamp": "2026-10-23T05:00:43Z",
+      "n_words": 937
+    },
+    {
+      "doc_id": "doc40",
+      "title": "Llama (language model)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Llama_(language_model)",
+      "revision_id": 1382452775,
+      "revision_timestamp": "2026-10-28T19:53:58Z",
+      "n_words": 3136
+    },
+    {
+      "doc_id": "doc41",
+      "title": "Mixture of experts",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
+      "revision_id": 1384652250,
+      "revision_timestamp": "2026-11-09T10:12:40Z",
+      "n_words": 2634
+    },
+    {
+      "doc_id": "doc42",
+      "title": "Foundation model",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Foundation_model",
+      "revision_id": 1386418551,
+      "revision_timestamp": "2026-11-18T12:13:17Z",
+      "n_words": 3914
+    },
+    {
+      "doc_id": "doc43",
+      "title": "Perplexity",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Perplexity",
+      "revision_id": 1384580628,
+      "revision_timestamp": "2026-11-09T00:02:42Z",
+      "n_words": 1029
+    },
+    {
+      "doc_id": "doc44",
+      "title": "Hallucination (artificial intelligence)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "revision_id": 1384607133,
+      "revision_timestamp": "2026-11-09T02:49:22Z",
+      "n_words": 5169
+    },
+    {
+      "doc_id": "doc45",
+      "title": "Prompt engineering",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+      "revision_id": 1384874081,
+      "revision_timestamp": "2026-11-10T15:04:29Z",
+      "n_words": 2817
+    },
+    {
+      "doc_id": "doc46",
+      "title": "Fine-tuning (deep learning)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)",
+      "revision_id": 1384627410,
+      "revision_timestamp": "2026-11-09T05:49:58Z",
+      "n_words": 735
+    },
+    {
+      "doc_id": "doc47",
+      "title": "Transfer learning",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transfer_learning",
+      "revision_id": 1385829666,
+      "revision_timestamp": "2026-11-15T11:34:33Z",
+      "n_words": 549
+    },
+    {
+      "doc_id": "doc48",
+      "title": "Reinforcement learning from human feedback",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+      "revision_id": 1382030889,
+      "revision_timestamp": "2026-10-26T03:37:43Z",
+      "n_words": 4142
+    },
+    {
+      "doc_id": "doc49",
+      "title": "Knowledge distillation",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+      "revision_id": 1383319962,
+      "revision_timestamp": "2026-11-02T02:33:13Z",
+      "n_words": 1393
+    },
+    {
+      "doc_id": "doc50",
+      "title": "ChatGPT",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT",
+      "revision_id": 1386623568,
+      "revision_timestamp": "2026-11-19T15:17:12Z",
+      "n_words": 5044
+    },
+    {
+      "doc_id": "doc51",
+      "title": "ELIZA",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ELIZA",
+      "revision_id": 1383547453,
+      "revision_timestamp": "2026-11-03T07:25:37Z",
+      "n_words": 3157
+    },
+    {
+      "doc_id": "doc52",
+      "title": "Natural language processing",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+      "revision_id": 1383133655,
+      "revision_timestamp": "2026-11-01T04:08:05Z",
+      "n_words": 4354
+    },
+    {
+      "doc_id": "doc53",
+      "title": "Named-entity recognition",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Named-entity_recognition",
+      "revision_id": 1368156295,
+      "revision_timestamp": "2026-08-07T09:53:34Z",
+      "n_words": 1995
+    },
+    {
+      "doc_id": "doc54",
+      "title": "Part-of-speech tagging",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Part-of-speech_tagging",
+      "revision_id": 1383247960,
+      "revision_timestamp": "2026-11-01T19:05:14Z",
+      "n_words": 1973
+    },
+    {
+      "doc_id": "doc55",
+      "title": "Sentiment analysis",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sentiment_analysis",
+      "revision_id": 1386207688,
+      "revision_timestamp": "2026-11-17T07:17:59Z",
+      "n_words": 4259
+    },
+    {
+      "doc_id": "doc56",
+      "title": "Machine translation",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Machine_translation",
+      "revision_id": 1383244117,
+      "revision_timestamp": "2026-11-01T18:46:48Z",
+      "n_words": 4008
+    },
+    {
+      "doc_id": "doc57",
+      "title": "Neural machine translation",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neural_machine_translation",
+      "revision_id": 1386276801,
+      "revision_timestamp": "2026-11-17T17:39:34Z",
+      "n_words": 2064
+    },
+    {
+      "doc_id": "doc58",
+      "title": "BLEU",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BLEU",
+      "revision_id": 1385819510,
+      "revision_timestamp": "2026-11-15T10:14:33Z",
+      "n_words": 1702
+    },
+    {
+      "doc_id": "doc59",
+      "title": "ROUGE (metric)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ROUGE_(metric)",
+      "revision_id": 1187242316,
+      "revision_timestamp": "2023-11-28T01:53:07Z",
+      "n_words": 172
+    },
+    {
+      "doc_id": "doc60",
+      "title": "Hidden Markov model",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hidden_Markov_model",
+      "revision_id": 1369030736,
+      "revision_timestamp": "2026-08-12T13:03:37Z",
+      "n_words": 4131
+    },
+    {
+      "doc_id": "doc61",
+      "title": "Viterbi algorithm",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Viterbi_algorithm",
+      "revision_id": 1383692772,
+      "revision_timestamp": "2026-11-04T05:29:24Z",
+      "n_words": 1964
+    },
+    {
+      "doc_id": "doc62",
+      "title": "Conditional random field",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Conditional_random_field",
+      "revision_id": 1383107165,
+      "revision_timestamp": "2026-11-01T00:57:18Z",
+      "n_words": 1226
+    },
+    {
+      "doc_id": "doc63",
+      "title": "Naive Bayes classifier",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naive_Bayes_classifier",
+      "revision_id": 1384523205,
+      "revision_timestamp": "2026-11-08T17:42:07Z",
+      "n_words": 3952
+    },
+    {
+      "doc_id": "doc64",
+      "title": "Gradient descent",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gradient_descent",
+      "revision_id": 1373673523,
+      "revision_timestamp": "2026-09-07T06:25:53Z",
+      "n_words": 2867
+    },
+    {
+      "doc_id": "doc65",
+      "title": "Stochastic gradient descent",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent",
+      "revision_id": 1383580804,
+      "revision_timestamp": "2026-11-03T13:44:08Z",
+      "n_words": 3667
+    },
+    {
+      "doc_id": "doc66",
+      "title": "Backpropagation",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation",
+      "revision_id": 1386722640,
+      "revision_timestamp": "2026-11-20T04:53:58Z",
+      "n_words": 3860
+    },
+    {
+      "doc_id": "doc67",
+      "title": "Softmax function",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Softmax_function",
+      "revision_id": 1384926698,
+      "revision_timestamp": "2026-11-10T21:15:28Z",
+      "n_words": 2730
+    },
+    {
+      "doc_id": "doc68",
+      "title": "Cross-entropy",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-entropy",
+      "revision_id": 1374965211,
+      "revision_timestamp": "2026-09-15T02:14:33Z",
+      "n_words": 1488
+    },
+    {
+      "doc_id": "doc69",
+      "title": "Overfitting",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "revision_id": 1374396766,
+      "revision_timestamp": "2026-09-11T20:32:43Z",
+      "n_words": 2370
+    },
+    {
+      "doc_id": "doc70",
+      "title": "Dropout (neural networks)",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dropout_(neural_networks)",
+      "revision_id": 1382560819,
+      "revision_timestamp": "2026-10-29T07:11:52Z",
+      "n_words": 795
+    },
+    {
+      "doc_id": "doc71",
+      "title": "Vanishing gradient problem",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vanishing_gradient_problem",
+      "revision_id": 1371947961,
+      "revision_timestamp": "2026-08-29T14:41:35Z",
+      "n_words": 1597
+    },
+    {
+      "doc_id": "doc72",
+      "title": "Residual neural network",
+      "source": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Residual_neural_network",
+      "revision_id": 1383259052,
+      "revision_timestamp": "2026-11-01T20:00:15Z",
+      "n_words": 1573
+    }
+  ]
+}
